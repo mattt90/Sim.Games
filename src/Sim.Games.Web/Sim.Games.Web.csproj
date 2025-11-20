@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sim.Games.Data\Sim.Games.Data.csproj" />
+    <ProjectReference Include="..\Racing\Sim.Games.Racing\Sim.Games.Racing.csproj" />
+  </ItemGroup>
+</Project>
